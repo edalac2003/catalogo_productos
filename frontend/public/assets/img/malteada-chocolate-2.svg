@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Malteada de Chocolate">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDBB99"/>
+      <stop offset="100%" stop-color="#A04000"/>
+    </linearGradient>
+    <linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A04000"/>
+      <stop offset="100%" stop-color="#6E2C00"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1b1b1b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="90" cy="80" r="70" fill="#ffffff" opacity="0.18"/>
+  <circle cx="530" cy="520" r="90" fill="#ffffff" opacity="0.12"/>
+  <g filter="url(#shadow)">
+    
+    <path d="M210 150 L230 430 Q250 470 300 470 Q350 470 370 430 L390 150 Z" fill="url(#liq)" stroke="#ffffff" stroke-width="8" opacity="0.95"/>
+    <path d="M210 150 L230 430 Q250 470 300 470 Q350 470 370 430 L390 150 Z" fill="none" stroke="#6E2C00" stroke-width="2" opacity="0.25"/>
+    <clipPath id="clip-2">
+      <path d="M210 150 L230 430 Q250 470 300 470 Q350 470 370 430 L390 150 Z"/>
+    </clipPath>
+    <g clip-path="url(#clip-2)">
+      <rect x="200" y="175" width="200" height="320" fill="url(#liq)"/>
+      
+        <rect x="255" y="215" width="28" height="28" rx="6" fill="#ffffff" opacity="0.28" transform="rotate(18 269 229)"/>
+        <rect x="310" y="250" width="22" height="22" rx="5" fill="#EDBB99" opacity="0.5" transform="rotate(-12 321 261)"/>
+        
+    </g>
+    <ellipse cx="300" cy="168" rx="78" ry="22" fill="#fffaf3"/><circle cx="268" cy="150" r="16" fill="#fffaf3"/><circle cx="330" cy="148" r="18" fill="#fffaf3"/>
+    <rect x="268" y="62" width="10" height="170" rx="5" transform="rotate(-14 273 147)" fill="#A04000"/>
+    <ellipse cx="250" cy="148" rx="22" ry="10" fill="#A04000"/>
+  </g>
+</svg>

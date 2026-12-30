@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Michelada Chamoy">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FADBD8"/>
+      <stop offset="100%" stop-color="#E74C3C"/>
+    </linearGradient>
+    <linearGradient id="liq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E74C3C"/>
+      <stop offset="100%" stop-color="#922B21"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1b1b1b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="90" cy="80" r="70" fill="#ffffff" opacity="0.18"/>
+  <circle cx="530" cy="520" r="90" fill="#ffffff" opacity="0.12"/>
+  <g filter="url(#shadow)">
+    
+    <path d="M220 160 L235 445 Q245 475 300 475 Q355 475 365 445 L380 160 Z" fill="url(#liq)" stroke="#ffffff" stroke-width="8" opacity="0.95"/>
+    <path d="M220 160 L235 445 Q245 475 300 475 Q355 475 365 445 L380 160 Z" fill="none" stroke="#922B21" stroke-width="2" opacity="0.25"/>
+    <clipPath id="clip-2">
+      <path d="M220 160 L235 445 Q245 475 300 475 Q355 475 365 445 L380 160 Z"/>
+    </clipPath>
+    <g clip-path="url(#clip-2)">
+      <rect x="200" y="175" width="200" height="320" fill="url(#liq)"/>
+      
+        <rect x="255" y="215" width="28" height="28" rx="6" fill="#ffffff" opacity="0.28" transform="rotate(18 269 229)"/>
+        <rect x="310" y="250" width="22" height="22" rx="5" fill="#FADBD8" opacity="0.5" transform="rotate(-12 321 261)"/>
+        
+    </g>
+    <ellipse cx="300" cy="175" rx="78" ry="16" fill="#f8f9f9" opacity="0.9"/>
+    <rect x="268" y="62" width="10" height="170" rx="5" transform="rotate(-14 273 147)" fill="#E74C3C"/>
+    <ellipse cx="250" cy="148" rx="22" ry="10" fill="#E74C3C"/>
+  </g>
+</svg>

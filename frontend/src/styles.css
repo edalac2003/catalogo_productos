@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Segoe UI", sans-serif;
+  --color-primary: #5d87ff;
+  --color-primary-dark: #4570ea;
+  --color-secondary: #49beff;
+  --color-error: #fa896b;
+  --color-success: #13deb9;
+  --color-warning: #ffae1f;
+  --color-ink: #2a3547;
+  --color-muted: #5a6a85;
+  --color-page: #f6f9fc;
+  --color-card: #ffffff;
+  --color-line: #d7dde2;
+  --color-banner: rgb(68 183 247 / 0.15);
+  --shadow-card: 0 0 2px rgb(145 158 171 / 0.3), 0 12px 24px -4px rgb(145 158 171 / 0.12);
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background: var(--color-page);
+  font-family: var(--font-sans);
+}
+
+.card-shop {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 7px;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: transform 100ms ease-in, box-shadow 100ms ease-in;
+}
+
+.card-shop:hover {
+  transform: scale(1.01);
+}
+
+.card-panel {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 7px;
+  box-shadow: var(--shadow-card);
+}
+
+.fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  color: white;
+  box-shadow: 0 4px 10px rgb(42 53 71 / 0.18);
+}
